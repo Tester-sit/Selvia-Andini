@@ -1,4 +1,4 @@
-const birthdayDate = new Date("2026-08-21T00:00:00");
+const birthdayDate = new Date("2026-08-27T00:00:00");
 
 const giftButton = document.getElementById("giftButton");
 
@@ -129,7 +129,7 @@ setInterval(updateCountdown, 1000);
    MESSAGE
 ========================= */
 
-const message = `Selamat ulang tahun ke-24, Ananda! 🎉
+const message = `Selamat ulang tahun ke-24, Selvia! 🎉
 
 Semoga di umur yang baru ini, semakin banyak hal baik yang datang dalam hidupmu.
 
@@ -143,7 +143,7 @@ Nikmati perjalananmu, kumpulkan pengalaman sebanyak-banyaknya, dan jangan lupa m
 
 Semoga tahun ini membawa lebih banyak cerita seru, kejutan menyenangkan, kesempatan baru, dan tentunya banyak kebahagiaan.
 
-Sekali lagi, Happy Birthday, Ananda Gustia! 🎂✨`;
+Sekali lagi, Happy Birthday, Selvia Andini! 🎂✨`;
 
 
 /* =========================
